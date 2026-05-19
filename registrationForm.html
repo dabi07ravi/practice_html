@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+  </head>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .reg_box {
+      background: white;
+      padding: 30px;
+      width: 500px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .reg_box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .input_group {
+      margin-bottom: 15px;
+      display: flex;
+    font-weight: bold;
+        gap: 8px;
+        align-items: center;
+    }
+
+        .input_group input {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+
+
+
+    .reg_btn {
+      width: 100%;
+      padding: 10px;
+      background: black;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .reg_btn:hover {
+      background: darkslategray;
+    }
+  </style>
+  <body>
+    <div class="reg_box">
+      <h2>Student Registration Form</h2>
+      <form>
+        <div class="input_group">
+          <label> Roll No :</label>
+          <input type="text" />
+        </div>
+
+        <div class="input_group">
+          <label> Student name :</label>
+          <input type="text" placeholder="First Name" /> -
+          <input type="text" placeholder="Last Name" />
+        </div>
+
+        <div class="input_group">
+          <label>Father's name :</label>
+          <input type="text" />
+        </div>
+
+        <div class="input_group">
+          <label>Date of birth :</label>
+          <input type="date" />
+        </div>
+
+        <div class="input_group">
+          <label> Mobile no :</label>
+          <input type="text" placeholder="+91" /> -
+          <input type="text" />
+        </div>
+
+        <div class="input_group">
+          <label>Email id : </label>
+          <input type="email" />
+        </div>
+
+        <div class="input_group">
+          <label>Password : </label>
+          <input type="password" />
+        </div>
+
+        <div class="input_group">
+          <label> Gender :</label>
+          <input type="radio" name="gender" /> Male
+          <input type="radio" name="gender" /> Female
+        </div>
+
+        <div class="input_group">
+          <label>Department : </label>
+        <input type="checkbox" /> CSE
+          <input type="checkbox" /> IT <input type="checkbox" /> ECE
+          <input type="checkbox" /> CIVIL <input type="checkbox" /> MECH
+        </div>
+
+        <div class="input_group">
+          <label>Course :</label>
+          <select>
+            <option>Mechanics</option>
+            <option>Thermo</option>
+            <option>Automobile</option>
+            </select>
+        </div>
+
+        <div class="input_group">
+          <label>Student Photo : </label>
+          <input type="file" />
+        </div>
+
+        <div class="input_group">
+          <label>City : </label>
+          <input type="text" />
+        </div>
+
+        <div class="input_group">
+          <label>Address : </label>
+          <input type="text" />
+        </div>
+
+        <button class="reg_btn" type="submit">REG</button>
+      </form>
+    </div>
+  </body>
+</html>
